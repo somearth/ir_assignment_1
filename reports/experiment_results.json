@@ -1,0 +1,234 @@
+{
+  "dataset_size": 11,
+  "dictionary_size": 85,
+  "normalization_comparison": [
+    {
+      "query": "information retrieval",
+      "normalization": "stem",
+      "avg_jaccard_quality": 0.0417,
+      "top_docs": "D2, D7"
+    },
+    {
+      "query": "information retrieval",
+      "normalization": "lemma",
+      "avg_jaccard_quality": 0.1266,
+      "top_docs": "D2, D7"
+    },
+    {
+      "query": "phrase query processing",
+      "normalization": "stem",
+      "avg_jaccard_quality": 0.2027,
+      "top_docs": "D11, D3, D2, D4"
+    },
+    {
+      "query": "phrase query processing",
+      "normalization": "lemma",
+      "avg_jaccard_quality": 0.1788,
+      "top_docs": "D11, D3, D2, D4, D10"
+    },
+    {
+      "query": "wildcard correction",
+      "normalization": "stem",
+      "avg_jaccard_quality": 0.1538,
+      "top_docs": "D7"
+    },
+    {
+      "query": "wildcard correction",
+      "normalization": "lemma",
+      "avg_jaccard_quality": 0.1538,
+      "top_docs": "D7"
+    },
+    {
+      "query": "binary tree index",
+      "normalization": "stem",
+      "avg_jaccard_quality": 0.0981,
+      "top_docs": "D8, D1, D2, D3, D4"
+    },
+    {
+      "query": "binary tree index",
+      "normalization": "lemma",
+      "avg_jaccard_quality": 0.0981,
+      "top_docs": "D8, D1, D2, D3, D4"
+    },
+    {
+      "query": "semantic meaning",
+      "normalization": "stem",
+      "avg_jaccard_quality": 0.2,
+      "top_docs": "D6"
+    },
+    {
+      "query": "semantic meaning",
+      "normalization": "lemma",
+      "avg_jaccard_quality": 0.2,
+      "top_docs": "D6"
+    }
+  ],
+  "phrase_queries": {
+    "phrase query processing": {
+      "biword_docs": [
+        "D11",
+        "D3"
+      ],
+      "positional_docs": [
+        "D3"
+      ],
+      "false_positives": [
+        "D11"
+      ]
+    },
+    "query processing accurate": {
+      "biword_docs": [],
+      "positional_docs": [],
+      "false_positives": []
+    }
+  },
+  "tree_comparison": [
+    {
+      "term": "information",
+      "bst_found": true,
+      "bst_comparisons": 27,
+      "bst_lookup_ms": 0.0127,
+      "btree_found": true,
+      "btree_comparisons": 8,
+      "btree_lookup_ms": 0.0083,
+      "retrieval_ms": 0.00164,
+      "posting_docs": "D2"
+    },
+    {
+      "term": "retrieval",
+      "bst_found": true,
+      "bst_comparisons": 61,
+      "bst_lookup_ms": 0.01503,
+      "btree_found": true,
+      "btree_comparisons": 8,
+      "btree_lookup_ms": 0.00612,
+      "retrieval_ms": 0.00206,
+      "posting_docs": "D2, D7"
+    },
+    {
+      "term": "phrase",
+      "bst_found": true,
+      "bst_comparisons": 48,
+      "bst_lookup_ms": 0.01229,
+      "btree_found": true,
+      "btree_comparisons": 3,
+      "btree_lookup_ms": 0.00268,
+      "retrieval_ms": 0.00125,
+      "posting_docs": "D3, D4, D11"
+    },
+    {
+      "term": "query",
+      "bst_found": true,
+      "bst_comparisons": 56,
+      "bst_lookup_ms": 0.01419,
+      "btree_found": true,
+      "btree_comparisons": 6,
+      "btree_lookup_ms": 0.00426,
+      "retrieval_ms": 0.00097,
+      "posting_docs": "D2, D3, D7, D10, D11"
+    },
+    {
+      "term": "process",
+      "bst_found": true,
+      "bst_comparisons": 54,
+      "bst_lookup_ms": 0.01478,
+      "btree_found": true,
+      "btree_comparisons": 8,
+      "btree_lookup_ms": 0.00583,
+      "retrieval_ms": 0.00137,
+      "posting_docs": "D2, D3, D11"
+    },
+    {
+      "term": "wildcard",
+      "bst_found": true,
+      "bst_comparisons": 84,
+      "bst_lookup_ms": 0.01882,
+      "btree_found": true,
+      "btree_comparisons": 12,
+      "btree_lookup_ms": 0.006,
+      "retrieval_ms": 0.00096,
+      "posting_docs": "D7"
+    },
+    {
+      "term": "correction",
+      "bst_found": true,
+      "bst_comparisons": 13,
+      "bst_lookup_ms": 0.00464,
+      "btree_found": true,
+      "btree_comparisons": 5,
+      "btree_lookup_ms": 0.0045,
+      "retrieval_ms": 0.00108,
+      "posting_docs": "D7"
+    },
+    {
+      "term": "binary",
+      "bst_found": true,
+      "bst_comparisons": 8,
+      "bst_lookup_ms": 0.00317,
+      "btree_found": true,
+      "btree_comparisons": 3,
+      "btree_lookup_ms": 0.00276,
+      "retrieval_ms": 0.00082,
+      "posting_docs": "D8"
+    },
+    {
+      "term": "tree",
+      "bst_found": true,
+      "bst_comparisons": 80,
+      "bst_lookup_ms": 0.01814,
+      "btree_found": true,
+      "btree_comparisons": 8,
+      "btree_lookup_ms": 0.00418,
+      "retrieval_ms": 0.0008,
+      "posting_docs": "D8"
+    },
+    {
+      "term": "index",
+      "bst_found": true,
+      "bst_comparisons": 26,
+      "bst_lookup_ms": 0.00608,
+      "btree_found": true,
+      "btree_comparisons": 7,
+      "btree_lookup_ms": 0.00476,
+      "retrieval_ms": 0.00076,
+      "posting_docs": "D1, D2, D3, D4, D7"
+    },
+    {
+      "term": "semantic",
+      "bst_found": true,
+      "bst_comparisons": 67,
+      "bst_lookup_ms": 0.0169,
+      "btree_found": true,
+      "btree_comparisons": 8,
+      "btree_lookup_ms": 0.00529,
+      "retrieval_ms": 0.00098,
+      "posting_docs": "D6"
+    },
+    {
+      "term": "mean",
+      "bst_found": true,
+      "bst_comparisons": 41,
+      "bst_lookup_ms": 0.00991,
+      "btree_found": true,
+      "btree_comparisons": 7,
+      "btree_lookup_ms": 0.00506,
+      "retrieval_ms": 0.00133,
+      "posting_docs": "D6"
+    }
+  ],
+  "tolerant_retrieval": {
+    "retrievel": [
+      "retrieve",
+      "retrieval"
+    ],
+    "indx": [
+      "index"
+    ],
+    "semant*": [
+      "semantic"
+    ],
+    "q?ery": [
+      "query"
+    ]
+  }
+}

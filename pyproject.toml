@@ -1,0 +1,14 @@
+[project]
+name = "ir-assignment-1"
+version = "1.0.0"
+description = "Streamlit based end-to-end Information Retrieval assignment"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2.0",
+    "pytest>=8.0.0",
+    "streamlit>=1.35.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

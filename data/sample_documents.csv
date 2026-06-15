@@ -1,0 +1,12 @@
+doc_id,text
+D1,"Machine learning models retrieve relevant documents from large text collections using indexing and ranking."
+D2,"Information retrieval systems use inverted indexes, tokenization, stop word removal, and query processing."
+D3,"A positional index stores token positions and supports accurate phrase query processing."
+D4,"A biword index stores adjacent token pairs but may return false positives for longer phrase searches."
+D5,"Stemming reduces words such as connected, connecting, and connection to shorter root-like forms."
+D6,"Lemmatization maps words to dictionary forms and often preserves more semantic meaning than stemming."
+D7,"Wildcard search, edit distance correction, and k-gram indexes support tolerant retrieval for imperfect queries."
+D8,"Binary search trees and B-trees can store dictionary terms, but B-trees are usually more balanced for lookup."
+D9,"Search engines rank documents with term frequency, inverse document frequency, and cosine similarity."
+D10,"Natural language queries benefit from preprocessing because lowercasing and normalization reduce vocabulary mismatch."
+D11,"A phrase query example can produce false positives when query processing terms appear apart."
